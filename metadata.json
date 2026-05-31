@@ -1,0 +1,6 @@
+{
+  "name": "Gemini AI Assistant",
+  "description": "An elegant, feature-rich Gemini-powered chat companion with prompt templates, parameters tuning, and secure local session history.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
